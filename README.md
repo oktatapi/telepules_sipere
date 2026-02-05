@@ -1,10 +1,6 @@
-# sipere expressapi template
+# telepules
 
-Express based REST API template.
-
-Website:
-
-* [https://sipere.github.io/sipere/](https://sipere.github.io/sipere/)
+Telepules REST API server, developed with Sipere
 
 ## Install dependencies
 
@@ -13,4 +9,10 @@ npm install
 npm run dev
 ```
 
-See the docs directory for details.
+See the **docs** directory for details.
+
+## Sipere
+
+Website:
+
+* [https://sipere.github.io/sipere/](https://sipere.github.io/sipere/)

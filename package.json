@@ -1,6 +1,6 @@
 {
   "name": "telepules_sipere",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "REST API project for telepules_sipere",
   "main": "index.js",
   "scripts": {
